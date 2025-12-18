@@ -1,0 +1,25 @@
+
+--- Processing Orders ---
+
+Processing ORD002
+ORD002 | APPROVE | Stock and capacity available
+
+Processing ORD001
+ORD001 | APPROVE | Stock and capacity available
+
+Processing ORD004
+ORD004 | SPLIT | Partial fulfillment possible: 20 units
+
+Processing ORD003
+ORD003 | SPLIT | Partial fulfillment possible: 180 units
+
+Processing ORD007
+ORD007 | SPLIT | Partial fulfillment possible: 70 units
+
+Processing ORD005
+ORD005 | SPLIT | Partial fulfillment possible: 100 units
+
+Processing ORD006
+ORD006 | SPLIT | Partial fulfillment possible: 30 units
+
+--- Processing Completed ---
